@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+conda-env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Model checkpoints (large files)
+checkpoints/*.pt
+checkpoints/*.pth
+
+# Dataset downloads (auto-downloaded by MedMNIST)
+data/*.npz
+data/*.gz
+data/*.zip
+
+# API keys
+.env
+*.env
+
+# Outputs (regenerable — uncomment if you want to track them)
+# outputs/
+
+# Logs
+*.log
