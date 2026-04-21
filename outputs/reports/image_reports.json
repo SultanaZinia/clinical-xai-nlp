@@ -1,0 +1,1542 @@
+[
+  {
+    "image_id": "test_0702",
+    "true_class": "Actinic keratoses",
+    "predicted_class": "Basal cell carcinoma",
+    "confidence": 0.9924,
+    "is_correct": false,
+    "top_3_predictions": [
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 0.992414653301239
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.004749663174152374
+      },
+      {
+        "class": 0,
+        "name": "Actinic keratoses",
+        "confidence": 0.0015535451238974929
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "moderately focused",
+      "intensity": "very strong",
+      "area_percentage": "18.6%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.592,
+        "x": 0.483
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was moderately focused with very strong intensity, covering approximately 18.6% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "moderately focused",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "18.6%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was moderately focused with very strong intensity, covering approximately 18.6% of the image area.",
+    "clinical_context": "The most common form of skin cancer. Usually slow-growing and rarely metastasizes, but can cause significant local tissue destruction if untreated. Often appears as a pearly or waxy bump, or a flat flesh-colored lesion.",
+    "true_class_context": "A rough, scaly patch caused by years of sun exposure. Considered precancerous \u2014 can develop into squamous cell carcinoma if untreated. Commonly found on sun-exposed areas (face, ears, hands). Treatment is recommended."
+  },
+  {
+    "image_id": "test_1271",
+    "true_class": "Actinic keratoses",
+    "predicted_class": "Basal cell carcinoma",
+    "confidence": 0.9917,
+    "is_correct": false,
+    "top_3_predictions": [
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 0.9916620254516602
+      },
+      {
+        "class": 0,
+        "name": "Actinic keratoses",
+        "confidence": 0.007501499727368355
+      },
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 0.00034223118564113975
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "widely distributed",
+      "intensity": "very strong",
+      "area_percentage": "37.9%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.593,
+        "x": 0.491
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was widely distributed with very strong intensity, covering approximately 37.9% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "widely distributed",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "37.9%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was widely distributed with very strong intensity, covering approximately 37.9% of the image area.",
+    "clinical_context": "The most common form of skin cancer. Usually slow-growing and rarely metastasizes, but can cause significant local tissue destruction if untreated. Often appears as a pearly or waxy bump, or a flat flesh-colored lesion.",
+    "true_class_context": "A rough, scaly patch caused by years of sun exposure. Considered precancerous \u2014 can develop into squamous cell carcinoma if untreated. Commonly found on sun-exposed areas (face, ears, hands). Treatment is recommended."
+  },
+  {
+    "image_id": "test_1375",
+    "true_class": "Actinic keratoses",
+    "predicted_class": "Actinic keratoses",
+    "confidence": 0.9993,
+    "is_correct": true,
+    "top_3_predictions": [
+      {
+        "class": 0,
+        "name": "Actinic keratoses",
+        "confidence": 0.9993481040000916
+      },
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 0.0005111765931360424
+      },
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 5.348745980882086e-05
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "widely distributed",
+      "intensity": "very strong",
+      "area_percentage": "38.8%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.531,
+        "x": 0.475
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was widely distributed with very strong intensity, covering approximately 38.8% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "widely distributed",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "38.8%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was widely distributed with very strong intensity, covering approximately 38.8% of the image area.",
+    "clinical_context": "A rough, scaly patch caused by years of sun exposure. Considered precancerous \u2014 can develop into squamous cell carcinoma if untreated. Commonly found on sun-exposed areas (face, ears, hands). Treatment is recommended.",
+    "true_class_context": null
+  },
+  {
+    "image_id": "test_0904",
+    "true_class": "Actinic keratoses",
+    "predicted_class": "Actinic keratoses",
+    "confidence": 0.9935,
+    "is_correct": true,
+    "top_3_predictions": [
+      {
+        "class": 0,
+        "name": "Actinic keratoses",
+        "confidence": 0.9935020804405212
+      },
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 0.0033464482985436916
+      },
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 0.001823444152250886
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "widely distributed",
+      "intensity": "very strong",
+      "area_percentage": "50.8%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.538,
+        "x": 0.548
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was widely distributed with very strong intensity, covering approximately 50.8% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "widely distributed",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "50.8%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was widely distributed with very strong intensity, covering approximately 50.8% of the image area.",
+    "clinical_context": "A rough, scaly patch caused by years of sun exposure. Considered precancerous \u2014 can develop into squamous cell carcinoma if untreated. Commonly found on sun-exposed areas (face, ears, hands). Treatment is recommended.",
+    "true_class_context": null
+  },
+  {
+    "image_id": "test_0640",
+    "true_class": "Actinic keratoses",
+    "predicted_class": "Actinic keratoses",
+    "confidence": 0.9932,
+    "is_correct": true,
+    "top_3_predictions": [
+      {
+        "class": 0,
+        "name": "Actinic keratoses",
+        "confidence": 0.993213415145874
+      },
+      {
+        "class": 3,
+        "name": "Dermatofibroma",
+        "confidence": 0.00276613375172019
+      },
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 0.0014095098013058305
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "widely distributed",
+      "intensity": "very strong",
+      "area_percentage": "35.6%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.568,
+        "x": 0.601
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was widely distributed with very strong intensity, covering approximately 35.6% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "widely distributed",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "35.6%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was widely distributed with very strong intensity, covering approximately 35.6% of the image area.",
+    "clinical_context": "A rough, scaly patch caused by years of sun exposure. Considered precancerous \u2014 can develop into squamous cell carcinoma if untreated. Commonly found on sun-exposed areas (face, ears, hands). Treatment is recommended.",
+    "true_class_context": null
+  },
+  {
+    "image_id": "test_1992",
+    "true_class": "Basal cell carcinoma",
+    "predicted_class": "Dermatofibroma",
+    "confidence": 0.9872,
+    "is_correct": false,
+    "top_3_predictions": [
+      {
+        "class": 3,
+        "name": "Dermatofibroma",
+        "confidence": 0.9871533513069153
+      },
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 0.012054940685629845
+      },
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 0.00036363175604492426
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "moderately focused",
+      "intensity": "very strong",
+      "area_percentage": "14.2%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.473,
+        "x": 0.507
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was moderately focused with very strong intensity, covering approximately 14.2% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "moderately focused",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "14.2%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was moderately focused with very strong intensity, covering approximately 14.2% of the image area.",
+    "clinical_context": "A common, benign skin nodule of unknown cause. Usually firm to the touch, brownish in color, and found on the legs. Typically painless and does not require treatment.",
+    "true_class_context": "The most common form of skin cancer. Usually slow-growing and rarely metastasizes, but can cause significant local tissue destruction if untreated. Often appears as a pearly or waxy bump, or a flat flesh-colored lesion."
+  },
+  {
+    "image_id": "test_1333",
+    "true_class": "Basal cell carcinoma",
+    "predicted_class": "Melanocytic nevi",
+    "confidence": 0.9542,
+    "is_correct": false,
+    "top_3_predictions": [
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.9542373418807983
+      },
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 0.0387769490480423
+      },
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 0.004435279406607151
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "broadly focused",
+      "intensity": "very strong",
+      "area_percentage": "22.4%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.517,
+        "x": 0.547
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was broadly focused with very strong intensity, covering approximately 22.4% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "broadly focused",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "22.4%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was broadly focused with very strong intensity, covering approximately 22.4% of the image area.",
+    "clinical_context": "Common moles \u2014 benign tumors of melanocytes. Usually uniform in color and symmetric. Monitoring for changes (size, shape, color) is recommended as some may rarely transform into melanoma.",
+    "true_class_context": "The most common form of skin cancer. Usually slow-growing and rarely metastasizes, but can cause significant local tissue destruction if untreated. Often appears as a pearly or waxy bump, or a flat flesh-colored lesion."
+  },
+  {
+    "image_id": "test_0792",
+    "true_class": "Basal cell carcinoma",
+    "predicted_class": "Basal cell carcinoma",
+    "confidence": 0.9998,
+    "is_correct": true,
+    "top_3_predictions": [
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 0.9997974038124084
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.00011222693865420297
+      },
+      {
+        "class": 6,
+        "name": "Vascular lesions",
+        "confidence": 4.783511394634843e-05
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "broadly focused",
+      "intensity": "very strong",
+      "area_percentage": "22.1%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.523,
+        "x": 0.484
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was broadly focused with very strong intensity, covering approximately 22.1% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "broadly focused",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "22.1%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was broadly focused with very strong intensity, covering approximately 22.1% of the image area.",
+    "clinical_context": "The most common form of skin cancer. Usually slow-growing and rarely metastasizes, but can cause significant local tissue destruction if untreated. Often appears as a pearly or waxy bump, or a flat flesh-colored lesion.",
+    "true_class_context": null
+  },
+  {
+    "image_id": "test_0302",
+    "true_class": "Basal cell carcinoma",
+    "predicted_class": "Basal cell carcinoma",
+    "confidence": 0.9995,
+    "is_correct": true,
+    "top_3_predictions": [
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 0.9995418787002563
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.0004472457221709192
+      },
+      {
+        "class": 6,
+        "name": "Vascular lesions",
+        "confidence": 5.672306997439591e-06
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "broadly focused",
+      "intensity": "very strong",
+      "area_percentage": "21.6%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.57,
+        "x": 0.601
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was broadly focused with very strong intensity, covering approximately 21.6% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "broadly focused",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "21.6%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was broadly focused with very strong intensity, covering approximately 21.6% of the image area.",
+    "clinical_context": "The most common form of skin cancer. Usually slow-growing and rarely metastasizes, but can cause significant local tissue destruction if untreated. Often appears as a pearly or waxy bump, or a flat flesh-colored lesion.",
+    "true_class_context": null
+  },
+  {
+    "image_id": "test_1132",
+    "true_class": "Basal cell carcinoma",
+    "predicted_class": "Basal cell carcinoma",
+    "confidence": 0.9994,
+    "is_correct": true,
+    "top_3_predictions": [
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 0.9994202852249146
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.00023684567713644356
+      },
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 0.00018506737251300365
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "broadly focused",
+      "intensity": "very strong",
+      "area_percentage": "21.3%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.549,
+        "x": 0.554
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was broadly focused with very strong intensity, covering approximately 21.3% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "broadly focused",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "21.3%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was broadly focused with very strong intensity, covering approximately 21.3% of the image area.",
+    "clinical_context": "The most common form of skin cancer. Usually slow-growing and rarely metastasizes, but can cause significant local tissue destruction if untreated. Often appears as a pearly or waxy bump, or a flat flesh-colored lesion.",
+    "true_class_context": null
+  },
+  {
+    "image_id": "test_0221",
+    "true_class": "Benign keratosis-like",
+    "predicted_class": "Actinic keratoses",
+    "confidence": 0.9925,
+    "is_correct": false,
+    "top_3_predictions": [
+      {
+        "class": 0,
+        "name": "Actinic keratoses",
+        "confidence": 0.9925414323806763
+      },
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 0.006725554820150137
+      },
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 0.0006301194662228227
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "broadly focused",
+      "intensity": "very strong",
+      "area_percentage": "33.9%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.559,
+        "x": 0.474
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was broadly focused with very strong intensity, covering approximately 33.9% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "broadly focused",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "33.9%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was broadly focused with very strong intensity, covering approximately 33.9% of the image area.",
+    "clinical_context": "A rough, scaly patch caused by years of sun exposure. Considered precancerous \u2014 can develop into squamous cell carcinoma if untreated. Commonly found on sun-exposed areas (face, ears, hands). Treatment is recommended.",
+    "true_class_context": "Non-cancerous skin growths including seborrheic keratoses and solar lentigo. Generally harmless and do not require treatment unless for cosmetic reasons. Can sometimes be confused with melanoma visually."
+  },
+  {
+    "image_id": "test_1096",
+    "true_class": "Benign keratosis-like",
+    "predicted_class": "Melanocytic nevi",
+    "confidence": 0.9716,
+    "is_correct": false,
+    "top_3_predictions": [
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.9715859293937683
+      },
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 0.028054388239979744
+      },
+      {
+        "class": 6,
+        "name": "Vascular lesions",
+        "confidence": 0.00019691478519234806
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "widely distributed",
+      "intensity": "very strong",
+      "area_percentage": "52.9%",
+      "location_note": "spanning both the center and border of the lesion",
+      "center_of_mass": {
+        "y": 0.372,
+        "x": 0.493
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, spanning both the center and border of the lesion. The attention was widely distributed with very strong intensity, covering approximately 52.9% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "widely distributed",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "52.9%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, spanning both the center and border of the lesion. The attention was widely distributed with very strong intensity, covering approximately 52.9% of the image area.",
+    "clinical_context": "Common moles \u2014 benign tumors of melanocytes. Usually uniform in color and symmetric. Monitoring for changes (size, shape, color) is recommended as some may rarely transform into melanoma.",
+    "true_class_context": "Non-cancerous skin growths including seborrheic keratoses and solar lentigo. Generally harmless and do not require treatment unless for cosmetic reasons. Can sometimes be confused with melanoma visually."
+  },
+  {
+    "image_id": "test_1808",
+    "true_class": "Benign keratosis-like",
+    "predicted_class": "Benign keratosis-like",
+    "confidence": 1.0,
+    "is_correct": true,
+    "top_3_predictions": [
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 0.9999727010726929
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 2.650704664119985e-05
+      },
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 5.104856768411992e-07
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "widely distributed",
+      "intensity": "very strong",
+      "area_percentage": "62.4%",
+      "location_note": "spanning both the center and border of the lesion",
+      "center_of_mass": {
+        "y": 0.476,
+        "x": 0.525
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, spanning both the center and border of the lesion. The attention was widely distributed with very strong intensity, covering approximately 62.4% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "widely distributed",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "62.4%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, spanning both the center and border of the lesion. The attention was widely distributed with very strong intensity, covering approximately 62.4% of the image area.",
+    "clinical_context": "Non-cancerous skin growths including seborrheic keratoses and solar lentigo. Generally harmless and do not require treatment unless for cosmetic reasons. Can sometimes be confused with melanoma visually.",
+    "true_class_context": null
+  },
+  {
+    "image_id": "test_1578",
+    "true_class": "Benign keratosis-like",
+    "predicted_class": "Benign keratosis-like",
+    "confidence": 1.0,
+    "is_correct": true,
+    "top_3_predictions": [
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 0.9999593496322632
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 2.8136715627624653e-05
+      },
+      {
+        "class": 0,
+        "name": "Actinic keratoses",
+        "confidence": 5.785142093372997e-06
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "widely distributed",
+      "intensity": "very strong",
+      "area_percentage": "53.6%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.447,
+        "x": 0.468
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was widely distributed with very strong intensity, covering approximately 53.6% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "widely distributed",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "53.6%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was widely distributed with very strong intensity, covering approximately 53.6% of the image area.",
+    "clinical_context": "Non-cancerous skin growths including seborrheic keratoses and solar lentigo. Generally harmless and do not require treatment unless for cosmetic reasons. Can sometimes be confused with melanoma visually.",
+    "true_class_context": null
+  },
+  {
+    "image_id": "test_1359",
+    "true_class": "Benign keratosis-like",
+    "predicted_class": "Benign keratosis-like",
+    "confidence": 0.9998,
+    "is_correct": true,
+    "top_3_predictions": [
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 0.9998195767402649
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.00013224969734437764
+      },
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 2.89267445623409e-05
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "broadly focused",
+      "intensity": "very strong",
+      "area_percentage": "27.7%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.529,
+        "x": 0.519
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was broadly focused with very strong intensity, covering approximately 27.7% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "broadly focused",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "27.7%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was broadly focused with very strong intensity, covering approximately 27.7% of the image area.",
+    "clinical_context": "Non-cancerous skin growths including seborrheic keratoses and solar lentigo. Generally harmless and do not require treatment unless for cosmetic reasons. Can sometimes be confused with melanoma visually.",
+    "true_class_context": null
+  },
+  {
+    "image_id": "test_1030",
+    "true_class": "Dermatofibroma",
+    "predicted_class": "Basal cell carcinoma",
+    "confidence": 0.9586,
+    "is_correct": false,
+    "top_3_predictions": [
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 0.9586358070373535
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.01880914345383644
+      },
+      {
+        "class": 3,
+        "name": "Dermatofibroma",
+        "confidence": 0.006437120493501425
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "moderately focused",
+      "intensity": "very strong",
+      "area_percentage": "17.7%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.59,
+        "x": 0.519
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was moderately focused with very strong intensity, covering approximately 17.7% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "moderately focused",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "17.7%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was moderately focused with very strong intensity, covering approximately 17.7% of the image area.",
+    "clinical_context": "The most common form of skin cancer. Usually slow-growing and rarely metastasizes, but can cause significant local tissue destruction if untreated. Often appears as a pearly or waxy bump, or a flat flesh-colored lesion.",
+    "true_class_context": "A common, benign skin nodule of unknown cause. Usually firm to the touch, brownish in color, and found on the legs. Typically painless and does not require treatment."
+  },
+  {
+    "image_id": "test_0111",
+    "true_class": "Dermatofibroma",
+    "predicted_class": "Basal cell carcinoma",
+    "confidence": 0.8883,
+    "is_correct": false,
+    "top_3_predictions": [
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 0.8883298635482788
+      },
+      {
+        "class": 0,
+        "name": "Actinic keratoses",
+        "confidence": 0.06505171209573746
+      },
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 0.029147446155548096
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "broadly focused",
+      "intensity": "very strong",
+      "area_percentage": "20.9%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.532,
+        "x": 0.482
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was broadly focused with very strong intensity, covering approximately 20.9% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "broadly focused",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "20.9%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was broadly focused with very strong intensity, covering approximately 20.9% of the image area.",
+    "clinical_context": "The most common form of skin cancer. Usually slow-growing and rarely metastasizes, but can cause significant local tissue destruction if untreated. Often appears as a pearly or waxy bump, or a flat flesh-colored lesion.",
+    "true_class_context": "A common, benign skin nodule of unknown cause. Usually firm to the touch, brownish in color, and found on the legs. Typically painless and does not require treatment."
+  },
+  {
+    "image_id": "test_1462",
+    "true_class": "Dermatofibroma",
+    "predicted_class": "Dermatofibroma",
+    "confidence": 1.0,
+    "is_correct": true,
+    "top_3_predictions": [
+      {
+        "class": 3,
+        "name": "Dermatofibroma",
+        "confidence": 0.9999990463256836
+      },
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 3.0245607263168495e-07
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 2.9758268738078186e-07
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "broadly focused",
+      "intensity": "very strong",
+      "area_percentage": "28.6%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.552,
+        "x": 0.453
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was broadly focused with very strong intensity, covering approximately 28.6% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "broadly focused",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "28.6%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was broadly focused with very strong intensity, covering approximately 28.6% of the image area.",
+    "clinical_context": "A common, benign skin nodule of unknown cause. Usually firm to the touch, brownish in color, and found on the legs. Typically painless and does not require treatment.",
+    "true_class_context": null
+  },
+  {
+    "image_id": "test_0600",
+    "true_class": "Dermatofibroma",
+    "predicted_class": "Dermatofibroma",
+    "confidence": 1.0,
+    "is_correct": true,
+    "top_3_predictions": [
+      {
+        "class": 3,
+        "name": "Dermatofibroma",
+        "confidence": 0.9999988079071045
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 5.197684913582634e-07
+      },
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 4.850017489843594e-07
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "broadly focused",
+      "intensity": "very strong",
+      "area_percentage": "34.8%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.544,
+        "x": 0.589
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was broadly focused with very strong intensity, covering approximately 34.8% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "broadly focused",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "34.8%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was broadly focused with very strong intensity, covering approximately 34.8% of the image area.",
+    "clinical_context": "A common, benign skin nodule of unknown cause. Usually firm to the touch, brownish in color, and found on the legs. Typically painless and does not require treatment.",
+    "true_class_context": null
+  },
+  {
+    "image_id": "test_0758",
+    "true_class": "Dermatofibroma",
+    "predicted_class": "Dermatofibroma",
+    "confidence": 1.0,
+    "is_correct": true,
+    "top_3_predictions": [
+      {
+        "class": 3,
+        "name": "Dermatofibroma",
+        "confidence": 0.9999693632125854
+      },
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 3.0634168069809675e-05
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 5.0254204353450405e-08
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "widely distributed",
+      "intensity": "very strong",
+      "area_percentage": "38.7%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.469,
+        "x": 0.583
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was widely distributed with very strong intensity, covering approximately 38.7% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "widely distributed",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "38.7%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was widely distributed with very strong intensity, covering approximately 38.7% of the image area.",
+    "clinical_context": "A common, benign skin nodule of unknown cause. Usually firm to the touch, brownish in color, and found on the legs. Typically painless and does not require treatment.",
+    "true_class_context": null
+  },
+  {
+    "image_id": "test_1415",
+    "true_class": "Melanoma",
+    "predicted_class": "Melanocytic nevi",
+    "confidence": 0.9969,
+    "is_correct": false,
+    "top_3_predictions": [
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.9968999624252319
+      },
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 0.0030408829916268587
+      },
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 2.1976642528898083e-05
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "broadly focused",
+      "intensity": "very strong",
+      "area_percentage": "21.5%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.554,
+        "x": 0.511
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was broadly focused with very strong intensity, covering approximately 21.5% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "broadly focused",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "21.5%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was broadly focused with very strong intensity, covering approximately 21.5% of the image area.",
+    "clinical_context": "Common moles \u2014 benign tumors of melanocytes. Usually uniform in color and symmetric. Monitoring for changes (size, shape, color) is recommended as some may rarely transform into melanoma.",
+    "true_class_context": "A serious and potentially life-threatening skin cancer arising from melanocytes. Early detection is critical for prognosis. Evaluated using the ABCDE criteria: Asymmetry, Border irregularity, Color variation, Diameter >6mm, and Evolution. Requires immediate clinical attention."
+  },
+  {
+    "image_id": "test_0598",
+    "true_class": "Melanoma",
+    "predicted_class": "Melanocytic nevi",
+    "confidence": 0.9961,
+    "is_correct": false,
+    "top_3_predictions": [
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.9961373209953308
+      },
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 0.0037960975896567106
+      },
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 5.6090400903485715e-05
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "moderately focused",
+      "intensity": "very strong",
+      "area_percentage": "16.7%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.526,
+        "x": 0.483
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was moderately focused with very strong intensity, covering approximately 16.7% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "moderately focused",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "16.7%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was moderately focused with very strong intensity, covering approximately 16.7% of the image area.",
+    "clinical_context": "Common moles \u2014 benign tumors of melanocytes. Usually uniform in color and symmetric. Monitoring for changes (size, shape, color) is recommended as some may rarely transform into melanoma.",
+    "true_class_context": "A serious and potentially life-threatening skin cancer arising from melanocytes. Early detection is critical for prognosis. Evaluated using the ABCDE criteria: Asymmetry, Border irregularity, Color variation, Diameter >6mm, and Evolution. Requires immediate clinical attention."
+  },
+  {
+    "image_id": "test_0210",
+    "true_class": "Melanoma",
+    "predicted_class": "Melanoma",
+    "confidence": 1.0,
+    "is_correct": true,
+    "top_3_predictions": [
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 0.9999749660491943
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 2.175982081098482e-05
+      },
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 1.0504900274099782e-06
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "widely distributed",
+      "intensity": "very strong",
+      "area_percentage": "38.9%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.566,
+        "x": 0.613
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was widely distributed with very strong intensity, covering approximately 38.9% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "widely distributed",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "38.9%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was widely distributed with very strong intensity, covering approximately 38.9% of the image area.",
+    "clinical_context": "A serious and potentially life-threatening skin cancer arising from melanocytes. Early detection is critical for prognosis. Evaluated using the ABCDE criteria: Asymmetry, Border irregularity, Color variation, Diameter >6mm, and Evolution. Requires immediate clinical attention.",
+    "true_class_context": null
+  },
+  {
+    "image_id": "test_0360",
+    "true_class": "Melanoma",
+    "predicted_class": "Melanoma",
+    "confidence": 0.9998,
+    "is_correct": true,
+    "top_3_predictions": [
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 0.9997983574867249
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.00018396801897324622
+      },
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 1.4598348570871167e-05
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "broadly focused",
+      "intensity": "very strong",
+      "area_percentage": "33.9%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.548,
+        "x": 0.494
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was broadly focused with very strong intensity, covering approximately 33.9% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "broadly focused",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "33.9%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was broadly focused with very strong intensity, covering approximately 33.9% of the image area.",
+    "clinical_context": "A serious and potentially life-threatening skin cancer arising from melanocytes. Early detection is critical for prognosis. Evaluated using the ABCDE criteria: Asymmetry, Border irregularity, Color variation, Diameter >6mm, and Evolution. Requires immediate clinical attention.",
+    "true_class_context": null
+  },
+  {
+    "image_id": "test_1850",
+    "true_class": "Melanoma",
+    "predicted_class": "Melanoma",
+    "confidence": 0.9998,
+    "is_correct": true,
+    "top_3_predictions": [
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 0.9997695088386536
+      },
+      {
+        "class": 6,
+        "name": "Vascular lesions",
+        "confidence": 0.00017331591516267508
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 2.8388183636707254e-05
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "widely distributed",
+      "intensity": "very strong",
+      "area_percentage": "58.3%",
+      "location_note": "spanning both the center and border of the lesion",
+      "center_of_mass": {
+        "y": 0.597,
+        "x": 0.567
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, spanning both the center and border of the lesion. The attention was widely distributed with very strong intensity, covering approximately 58.3% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "widely distributed",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "58.3%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, spanning both the center and border of the lesion. The attention was widely distributed with very strong intensity, covering approximately 58.3% of the image area.",
+    "clinical_context": "A serious and potentially life-threatening skin cancer arising from melanocytes. Early detection is critical for prognosis. Evaluated using the ABCDE criteria: Asymmetry, Border irregularity, Color variation, Diameter >6mm, and Evolution. Requires immediate clinical attention.",
+    "true_class_context": null
+  },
+  {
+    "image_id": "test_1927",
+    "true_class": "Melanocytic nevi",
+    "predicted_class": "Benign keratosis-like",
+    "confidence": 0.9983,
+    "is_correct": false,
+    "top_3_predictions": [
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 0.9982581734657288
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.001176044694148004
+      },
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 0.0005081186536699533
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "widely distributed",
+      "intensity": "very strong",
+      "area_percentage": "60.6%",
+      "location_note": "spanning both the center and border of the lesion",
+      "center_of_mass": {
+        "y": 0.428,
+        "x": 0.522
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, spanning both the center and border of the lesion. The attention was widely distributed with very strong intensity, covering approximately 60.6% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "widely distributed",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "60.6%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, spanning both the center and border of the lesion. The attention was widely distributed with very strong intensity, covering approximately 60.6% of the image area.",
+    "clinical_context": "Non-cancerous skin growths including seborrheic keratoses and solar lentigo. Generally harmless and do not require treatment unless for cosmetic reasons. Can sometimes be confused with melanoma visually.",
+    "true_class_context": "Common moles \u2014 benign tumors of melanocytes. Usually uniform in color and symmetric. Monitoring for changes (size, shape, color) is recommended as some may rarely transform into melanoma."
+  },
+  {
+    "image_id": "test_0400",
+    "true_class": "Melanocytic nevi",
+    "predicted_class": "Basal cell carcinoma",
+    "confidence": 0.9857,
+    "is_correct": false,
+    "top_3_predictions": [
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 0.9857434630393982
+      },
+      {
+        "class": 6,
+        "name": "Vascular lesions",
+        "confidence": 0.009118265472352505
+      },
+      {
+        "class": 3,
+        "name": "Dermatofibroma",
+        "confidence": 0.0016433709533885121
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "moderately focused",
+      "intensity": "very strong",
+      "area_percentage": "17.1%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.629,
+        "x": 0.535
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was moderately focused with very strong intensity, covering approximately 17.1% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "moderately focused",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "17.1%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was moderately focused with very strong intensity, covering approximately 17.1% of the image area.",
+    "clinical_context": "The most common form of skin cancer. Usually slow-growing and rarely metastasizes, but can cause significant local tissue destruction if untreated. Often appears as a pearly or waxy bump, or a flat flesh-colored lesion.",
+    "true_class_context": "Common moles \u2014 benign tumors of melanocytes. Usually uniform in color and symmetric. Monitoring for changes (size, shape, color) is recommended as some may rarely transform into melanoma."
+  },
+  {
+    "image_id": "test_0207",
+    "true_class": "Melanocytic nevi",
+    "predicted_class": "Melanocytic nevi",
+    "confidence": 1.0,
+    "is_correct": true,
+    "top_3_predictions": [
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 1.0
+      },
+      {
+        "class": 6,
+        "name": "Vascular lesions",
+        "confidence": 4.631419159295547e-08
+      },
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 7.959777725830008e-09
+      }
+    ],
+    "gradcam_description": {
+      "position": "upper-center",
+      "spread": "widely distributed",
+      "intensity": "very strong",
+      "area_percentage": "36.2%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.321,
+        "x": 0.493
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the upper-center region of the image, centered on the lesion. The attention was widely distributed with very strong intensity, covering approximately 36.2% of the image area."
+    },
+    "gradcam_focus_region": "upper-center",
+    "gradcam_spread": "widely distributed",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "36.2%",
+    "gradcam_summary": "The model focused most strongly on the upper-center region of the image, centered on the lesion. The attention was widely distributed with very strong intensity, covering approximately 36.2% of the image area.",
+    "clinical_context": "Common moles \u2014 benign tumors of melanocytes. Usually uniform in color and symmetric. Monitoring for changes (size, shape, color) is recommended as some may rarely transform into melanoma.",
+    "true_class_context": null
+  },
+  {
+    "image_id": "test_1824",
+    "true_class": "Melanocytic nevi",
+    "predicted_class": "Melanocytic nevi",
+    "confidence": 1.0,
+    "is_correct": true,
+    "top_3_predictions": [
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.9999998807907104
+      },
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 5.4393122894680346e-08
+      },
+      {
+        "class": 6,
+        "name": "Vascular lesions",
+        "confidence": 3.3429877532853425e-08
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "widely distributed",
+      "intensity": "very strong",
+      "area_percentage": "60.8%",
+      "location_note": "spanning both the center and border of the lesion",
+      "center_of_mass": {
+        "y": 0.376,
+        "x": 0.487
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, spanning both the center and border of the lesion. The attention was widely distributed with very strong intensity, covering approximately 60.8% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "widely distributed",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "60.8%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, spanning both the center and border of the lesion. The attention was widely distributed with very strong intensity, covering approximately 60.8% of the image area.",
+    "clinical_context": "Common moles \u2014 benign tumors of melanocytes. Usually uniform in color and symmetric. Monitoring for changes (size, shape, color) is recommended as some may rarely transform into melanoma.",
+    "true_class_context": null
+  },
+  {
+    "image_id": "test_0966",
+    "true_class": "Melanocytic nevi",
+    "predicted_class": "Melanocytic nevi",
+    "confidence": 1.0,
+    "is_correct": true,
+    "top_3_predictions": [
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.9999994039535522
+      },
+      {
+        "class": 6,
+        "name": "Vascular lesions",
+        "confidence": 3.808146118444711e-07
+      },
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 1.0510834158594662e-07
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "widely distributed",
+      "intensity": "very strong",
+      "area_percentage": "48.8%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.365,
+        "x": 0.504
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was widely distributed with very strong intensity, covering approximately 48.8% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "widely distributed",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "48.8%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was widely distributed with very strong intensity, covering approximately 48.8% of the image area.",
+    "clinical_context": "Common moles \u2014 benign tumors of melanocytes. Usually uniform in color and symmetric. Monitoring for changes (size, shape, color) is recommended as some may rarely transform into melanoma.",
+    "true_class_context": null
+  },
+  {
+    "image_id": "test_1636",
+    "true_class": "Vascular lesions",
+    "predicted_class": "Dermatofibroma",
+    "confidence": 0.9387,
+    "is_correct": false,
+    "top_3_predictions": [
+      {
+        "class": 3,
+        "name": "Dermatofibroma",
+        "confidence": 0.9387303590774536
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.030686382204294205
+      },
+      {
+        "class": 6,
+        "name": "Vascular lesions",
+        "confidence": 0.025882016867399216
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "broadly focused",
+      "intensity": "very strong",
+      "area_percentage": "20.6%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.519,
+        "x": 0.527
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was broadly focused with very strong intensity, covering approximately 20.6% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "broadly focused",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "20.6%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was broadly focused with very strong intensity, covering approximately 20.6% of the image area.",
+    "clinical_context": "A common, benign skin nodule of unknown cause. Usually firm to the touch, brownish in color, and found on the legs. Typically painless and does not require treatment.",
+    "true_class_context": "Lesions related to blood vessels, including angiomas, angiokeratomas, and pyogenic granulomas. Usually benign. Characterized by red, purple, or blue coloration due to blood vessel involvement."
+  },
+  {
+    "image_id": "test_1089",
+    "true_class": "Vascular lesions",
+    "predicted_class": "Melanocytic nevi",
+    "confidence": 0.8034,
+    "is_correct": false,
+    "top_3_predictions": [
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.8033998608589172
+      },
+      {
+        "class": 6,
+        "name": "Vascular lesions",
+        "confidence": 0.19247563183307648
+      },
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 0.002002442255616188
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "widely distributed",
+      "intensity": "very strong",
+      "area_percentage": "44.7%",
+      "location_note": "spanning both the center and border of the lesion",
+      "center_of_mass": {
+        "y": 0.369,
+        "x": 0.378
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, spanning both the center and border of the lesion. The attention was widely distributed with very strong intensity, covering approximately 44.7% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "widely distributed",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "44.7%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, spanning both the center and border of the lesion. The attention was widely distributed with very strong intensity, covering approximately 44.7% of the image area.",
+    "clinical_context": "Common moles \u2014 benign tumors of melanocytes. Usually uniform in color and symmetric. Monitoring for changes (size, shape, color) is recommended as some may rarely transform into melanoma.",
+    "true_class_context": "Lesions related to blood vessels, including angiomas, angiokeratomas, and pyogenic granulomas. Usually benign. Characterized by red, purple, or blue coloration due to blood vessel involvement."
+  },
+  {
+    "image_id": "test_1718",
+    "true_class": "Vascular lesions",
+    "predicted_class": "Vascular lesions",
+    "confidence": 1.0,
+    "is_correct": true,
+    "top_3_predictions": [
+      {
+        "class": 6,
+        "name": "Vascular lesions",
+        "confidence": 1.0
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 2.9495856423977784e-08
+      },
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 2.9238533372222264e-08
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "broadly focused",
+      "intensity": "very strong",
+      "area_percentage": "30.7%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.513,
+        "x": 0.514
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was broadly focused with very strong intensity, covering approximately 30.7% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "broadly focused",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "30.7%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was broadly focused with very strong intensity, covering approximately 30.7% of the image area.",
+    "clinical_context": "Lesions related to blood vessels, including angiomas, angiokeratomas, and pyogenic granulomas. Usually benign. Characterized by red, purple, or blue coloration due to blood vessel involvement.",
+    "true_class_context": null
+  },
+  {
+    "image_id": "test_1784",
+    "true_class": "Vascular lesions",
+    "predicted_class": "Vascular lesions",
+    "confidence": 1.0,
+    "is_correct": true,
+    "top_3_predictions": [
+      {
+        "class": 6,
+        "name": "Vascular lesions",
+        "confidence": 1.0
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 1.674524519046372e-08
+      },
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 1.189266907175579e-09
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "broadly focused",
+      "intensity": "very strong",
+      "area_percentage": "28.3%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.444,
+        "x": 0.592
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was broadly focused with very strong intensity, covering approximately 28.3% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "broadly focused",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "28.3%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was broadly focused with very strong intensity, covering approximately 28.3% of the image area.",
+    "clinical_context": "Lesions related to blood vessels, including angiomas, angiokeratomas, and pyogenic granulomas. Usually benign. Characterized by red, purple, or blue coloration due to blood vessel involvement.",
+    "true_class_context": null
+  },
+  {
+    "image_id": "test_1984",
+    "true_class": "Vascular lesions",
+    "predicted_class": "Vascular lesions",
+    "confidence": 1.0,
+    "is_correct": true,
+    "top_3_predictions": [
+      {
+        "class": 6,
+        "name": "Vascular lesions",
+        "confidence": 0.9999998807907104
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 8.895931813412972e-08
+      },
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 4.766010519574593e-08
+      }
+    ],
+    "gradcam_description": {
+      "position": "middle-center",
+      "spread": "moderately focused",
+      "intensity": "very strong",
+      "area_percentage": "19.9%",
+      "location_note": "centered on the lesion",
+      "center_of_mass": {
+        "y": 0.514,
+        "x": 0.519
+      },
+      "max_activation": 1.0,
+      "summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was moderately focused with very strong intensity, covering approximately 19.9% of the image area."
+    },
+    "gradcam_focus_region": "middle-center",
+    "gradcam_spread": "moderately focused",
+    "gradcam_intensity": "very strong",
+    "gradcam_area": "19.9%",
+    "gradcam_summary": "The model focused most strongly on the middle-center region of the image, centered on the lesion. The attention was moderately focused with very strong intensity, covering approximately 19.9% of the image area.",
+    "clinical_context": "Lesions related to blood vessels, including angiomas, angiokeratomas, and pyogenic granulomas. Usually benign. Characterized by red, purple, or blue coloration due to blood vessel involvement.",
+    "true_class_context": null
+  }
+]

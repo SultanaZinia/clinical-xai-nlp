@@ -43,3 +43,6 @@ data/*.zip
 
 # Logs
 *.log
+
+# Old step-based source files (archived)
+src/_old_steps/

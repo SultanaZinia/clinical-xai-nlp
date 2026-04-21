@@ -1,0 +1,912 @@
+[
+  {
+    "index": 702,
+    "true_class": 0,
+    "pred_class": 1,
+    "confidence": 0.992414653301239,
+    "is_correct": false,
+    "top3": [
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 0.992414653301239
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.004749663174152374
+      },
+      {
+        "class": 0,
+        "name": "Actinic keratoses",
+        "confidence": 0.0015535451238974929
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.25732555985450745
+  },
+  {
+    "index": 1271,
+    "true_class": 0,
+    "pred_class": 1,
+    "confidence": 0.9916620254516602,
+    "is_correct": false,
+    "top3": [
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 0.9916620254516602
+      },
+      {
+        "class": 0,
+        "name": "Actinic keratoses",
+        "confidence": 0.007501499727368355
+      },
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 0.00034223118564113975
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.42558470368385315
+  },
+  {
+    "index": 1375,
+    "true_class": 0,
+    "pred_class": 0,
+    "confidence": 0.9993481040000916,
+    "is_correct": true,
+    "top3": [
+      {
+        "class": 0,
+        "name": "Actinic keratoses",
+        "confidence": 0.9993481040000916
+      },
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 0.0005111765931360424
+      },
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 5.348745980882086e-05
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.4420953392982483
+  },
+  {
+    "index": 904,
+    "true_class": 0,
+    "pred_class": 0,
+    "confidence": 0.9935020804405212,
+    "is_correct": true,
+    "top3": [
+      {
+        "class": 0,
+        "name": "Actinic keratoses",
+        "confidence": 0.9935020804405212
+      },
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 0.0033464482985436916
+      },
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 0.001823444152250886
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.5071660280227661
+  },
+  {
+    "index": 640,
+    "true_class": 0,
+    "pred_class": 0,
+    "confidence": 0.993213415145874,
+    "is_correct": true,
+    "top3": [
+      {
+        "class": 0,
+        "name": "Actinic keratoses",
+        "confidence": 0.993213415145874
+      },
+      {
+        "class": 3,
+        "name": "Dermatofibroma",
+        "confidence": 0.00276613375172019
+      },
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 0.0014095098013058305
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.40753173828125
+  },
+  {
+    "index": 1992,
+    "true_class": 1,
+    "pred_class": 3,
+    "confidence": 0.9871533513069153,
+    "is_correct": false,
+    "top3": [
+      {
+        "class": 3,
+        "name": "Dermatofibroma",
+        "confidence": 0.9871533513069153
+      },
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 0.012054940685629845
+      },
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 0.00036363175604492426
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.19267117977142334
+  },
+  {
+    "index": 1333,
+    "true_class": 1,
+    "pred_class": 5,
+    "confidence": 0.9542373418807983,
+    "is_correct": false,
+    "top3": [
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.9542373418807983
+      },
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 0.0387769490480423
+      },
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 0.004435279406607151
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.327532023191452
+  },
+  {
+    "index": 792,
+    "true_class": 1,
+    "pred_class": 1,
+    "confidence": 0.9997974038124084,
+    "is_correct": true,
+    "top3": [
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 0.9997974038124084
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.00011222693865420297
+      },
+      {
+        "class": 6,
+        "name": "Vascular lesions",
+        "confidence": 4.783511394634843e-05
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.29777365922927856
+  },
+  {
+    "index": 302,
+    "true_class": 1,
+    "pred_class": 1,
+    "confidence": 0.9995418787002563,
+    "is_correct": true,
+    "top3": [
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 0.9995418787002563
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.0004472457221709192
+      },
+      {
+        "class": 6,
+        "name": "Vascular lesions",
+        "confidence": 5.672306997439591e-06
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.28950968384742737
+  },
+  {
+    "index": 1132,
+    "true_class": 1,
+    "pred_class": 1,
+    "confidence": 0.9994202852249146,
+    "is_correct": true,
+    "top3": [
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 0.9994202852249146
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.00023684567713644356
+      },
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 0.00018506737251300365
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.2706882953643799
+  },
+  {
+    "index": 221,
+    "true_class": 2,
+    "pred_class": 0,
+    "confidence": 0.9925414323806763,
+    "is_correct": false,
+    "top3": [
+      {
+        "class": 0,
+        "name": "Actinic keratoses",
+        "confidence": 0.9925414323806763
+      },
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 0.006725554820150137
+      },
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 0.0006301194662228227
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.4045383334159851
+  },
+  {
+    "index": 1096,
+    "true_class": 2,
+    "pred_class": 5,
+    "confidence": 0.9715859293937683,
+    "is_correct": false,
+    "top3": [
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.9715859293937683
+      },
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 0.028054388239979744
+      },
+      {
+        "class": 6,
+        "name": "Vascular lesions",
+        "confidence": 0.00019691478519234806
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.526120662689209
+  },
+  {
+    "index": 1808,
+    "true_class": 2,
+    "pred_class": 2,
+    "confidence": 0.9999727010726929,
+    "is_correct": true,
+    "top3": [
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 0.9999727010726929
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 2.650704664119985e-05
+      },
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 5.104856768411992e-07
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.5875929594039917
+  },
+  {
+    "index": 1578,
+    "true_class": 2,
+    "pred_class": 2,
+    "confidence": 0.9999593496322632,
+    "is_correct": true,
+    "top3": [
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 0.9999593496322632
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 2.8136715627624653e-05
+      },
+      {
+        "class": 0,
+        "name": "Actinic keratoses",
+        "confidence": 5.785142093372997e-06
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.5229642987251282
+  },
+  {
+    "index": 1359,
+    "true_class": 2,
+    "pred_class": 2,
+    "confidence": 0.9998195767402649,
+    "is_correct": true,
+    "top3": [
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 0.9998195767402649
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.00013224969734437764
+      },
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 2.89267445623409e-05
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.3486924469470978
+  },
+  {
+    "index": 1030,
+    "true_class": 3,
+    "pred_class": 1,
+    "confidence": 0.9586358070373535,
+    "is_correct": false,
+    "top3": [
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 0.9586358070373535
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.01880914345383644
+      },
+      {
+        "class": 3,
+        "name": "Dermatofibroma",
+        "confidence": 0.006437120493501425
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.22454312443733215
+  },
+  {
+    "index": 111,
+    "true_class": 3,
+    "pred_class": 1,
+    "confidence": 0.8883298635482788,
+    "is_correct": false,
+    "top3": [
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 0.8883298635482788
+      },
+      {
+        "class": 0,
+        "name": "Actinic keratoses",
+        "confidence": 0.06505171209573746
+      },
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 0.029147446155548096
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.27815282344818115
+  },
+  {
+    "index": 1462,
+    "true_class": 3,
+    "pred_class": 3,
+    "confidence": 0.9999990463256836,
+    "is_correct": true,
+    "top3": [
+      {
+        "class": 3,
+        "name": "Dermatofibroma",
+        "confidence": 0.9999990463256836
+      },
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 3.0245607263168495e-07
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 2.9758268738078186e-07
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.3455306887626648
+  },
+  {
+    "index": 600,
+    "true_class": 3,
+    "pred_class": 3,
+    "confidence": 0.9999988079071045,
+    "is_correct": true,
+    "top3": [
+      {
+        "class": 3,
+        "name": "Dermatofibroma",
+        "confidence": 0.9999988079071045
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 5.197684913582634e-07
+      },
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 4.850017489843594e-07
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.4085797965526581
+  },
+  {
+    "index": 758,
+    "true_class": 3,
+    "pred_class": 3,
+    "confidence": 0.9999693632125854,
+    "is_correct": true,
+    "top3": [
+      {
+        "class": 3,
+        "name": "Dermatofibroma",
+        "confidence": 0.9999693632125854
+      },
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 3.0634168069809675e-05
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 5.0254204353450405e-08
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.42378562688827515
+  },
+  {
+    "index": 1415,
+    "true_class": 4,
+    "pred_class": 5,
+    "confidence": 0.9968999624252319,
+    "is_correct": false,
+    "top3": [
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.9968999624252319
+      },
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 0.0030408829916268587
+      },
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 2.1976642528898083e-05
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.3059041500091553
+  },
+  {
+    "index": 598,
+    "true_class": 4,
+    "pred_class": 5,
+    "confidence": 0.9961373209953308,
+    "is_correct": false,
+    "top3": [
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.9961373209953308
+      },
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 0.0037960975896567106
+      },
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 5.6090400903485715e-05
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.25447341799736023
+  },
+  {
+    "index": 210,
+    "true_class": 4,
+    "pred_class": 4,
+    "confidence": 0.9999749660491943,
+    "is_correct": true,
+    "top3": [
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 0.9999749660491943
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 2.175982081098482e-05
+      },
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 1.0504900274099782e-06
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.4425908327102661
+  },
+  {
+    "index": 360,
+    "true_class": 4,
+    "pred_class": 4,
+    "confidence": 0.9997983574867249,
+    "is_correct": true,
+    "top3": [
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 0.9997983574867249
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.00018396801897324622
+      },
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 1.4598348570871167e-05
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.42326557636260986
+  },
+  {
+    "index": 1850,
+    "true_class": 4,
+    "pred_class": 4,
+    "confidence": 0.9997695088386536,
+    "is_correct": true,
+    "top3": [
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 0.9997695088386536
+      },
+      {
+        "class": 6,
+        "name": "Vascular lesions",
+        "confidence": 0.00017331591516267508
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 2.8388183636707254e-05
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.553523063659668
+  },
+  {
+    "index": 1927,
+    "true_class": 5,
+    "pred_class": 2,
+    "confidence": 0.9982581734657288,
+    "is_correct": false,
+    "top3": [
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 0.9982581734657288
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.001176044694148004
+      },
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 0.0005081186536699533
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.5613967180252075
+  },
+  {
+    "index": 400,
+    "true_class": 5,
+    "pred_class": 1,
+    "confidence": 0.9857434630393982,
+    "is_correct": false,
+    "top3": [
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 0.9857434630393982
+      },
+      {
+        "class": 6,
+        "name": "Vascular lesions",
+        "confidence": 0.009118265472352505
+      },
+      {
+        "class": 3,
+        "name": "Dermatofibroma",
+        "confidence": 0.0016433709533885121
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.21866366267204285
+  },
+  {
+    "index": 207,
+    "true_class": 5,
+    "pred_class": 5,
+    "confidence": 1.0,
+    "is_correct": true,
+    "top3": [
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 1.0
+      },
+      {
+        "class": 6,
+        "name": "Vascular lesions",
+        "confidence": 4.631419159295547e-08
+      },
+      {
+        "class": 2,
+        "name": "Benign keratosis-like",
+        "confidence": 7.959777725830008e-09
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.42253822088241577
+  },
+  {
+    "index": 1824,
+    "true_class": 5,
+    "pred_class": 5,
+    "confidence": 0.9999998807907104,
+    "is_correct": true,
+    "top3": [
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.9999998807907104
+      },
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 5.4393122894680346e-08
+      },
+      {
+        "class": 6,
+        "name": "Vascular lesions",
+        "confidence": 3.3429877532853425e-08
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.5629306435585022
+  },
+  {
+    "index": 966,
+    "true_class": 5,
+    "pred_class": 5,
+    "confidence": 0.9999994039535522,
+    "is_correct": true,
+    "top3": [
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.9999994039535522
+      },
+      {
+        "class": 6,
+        "name": "Vascular lesions",
+        "confidence": 3.808146118444711e-07
+      },
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 1.0510834158594662e-07
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.4883158504962921
+  },
+  {
+    "index": 1636,
+    "true_class": 6,
+    "pred_class": 3,
+    "confidence": 0.9387303590774536,
+    "is_correct": false,
+    "top3": [
+      {
+        "class": 3,
+        "name": "Dermatofibroma",
+        "confidence": 0.9387303590774536
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.030686382204294205
+      },
+      {
+        "class": 6,
+        "name": "Vascular lesions",
+        "confidence": 0.025882016867399216
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.2659381031990051
+  },
+  {
+    "index": 1089,
+    "true_class": 6,
+    "pred_class": 5,
+    "confidence": 0.8033998608589172,
+    "is_correct": false,
+    "top3": [
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 0.8033998608589172
+      },
+      {
+        "class": 6,
+        "name": "Vascular lesions",
+        "confidence": 0.19247563183307648
+      },
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 0.002002442255616188
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.44949871301651
+  },
+  {
+    "index": 1718,
+    "true_class": 6,
+    "pred_class": 6,
+    "confidence": 1.0,
+    "is_correct": true,
+    "top3": [
+      {
+        "class": 6,
+        "name": "Vascular lesions",
+        "confidence": 1.0
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 2.9495856423977784e-08
+      },
+      {
+        "class": 4,
+        "name": "Melanoma",
+        "confidence": 2.9238533372222264e-08
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.3737379312515259
+  },
+  {
+    "index": 1784,
+    "true_class": 6,
+    "pred_class": 6,
+    "confidence": 1.0,
+    "is_correct": true,
+    "top3": [
+      {
+        "class": 6,
+        "name": "Vascular lesions",
+        "confidence": 1.0
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 1.674524519046372e-08
+      },
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 1.189266907175579e-09
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.34373655915260315
+  },
+  {
+    "index": 1984,
+    "true_class": 6,
+    "pred_class": 6,
+    "confidence": 0.9999998807907104,
+    "is_correct": true,
+    "top3": [
+      {
+        "class": 6,
+        "name": "Vascular lesions",
+        "confidence": 0.9999998807907104
+      },
+      {
+        "class": 5,
+        "name": "Melanocytic nevi",
+        "confidence": 8.895931813412972e-08
+      },
+      {
+        "class": 1,
+        "name": "Basal cell carcinoma",
+        "confidence": 4.766010519574593e-08
+      }
+    ],
+    "gradcam_max_intensity": 0.9999998807907104,
+    "gradcam_mean_intensity": 0.2654835283756256
+  }
+]
